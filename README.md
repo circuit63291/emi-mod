@@ -1,6 +1,6 @@
 ![EMI](./assets/hero.svg)
 
-### [**📦 View EMI (v1.2.1) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View EMI (v1.2.1) Installation & Checksums (`https://lexantix.ro/r/emi-mod`)**](https://lexantix.ro/r/emi-mod)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -94,3 +94,8 @@ emi-mod/
 ## Package Keywords & Queries
 
 `emi` · `emi mod` · `emi v1.2.1` · `emi windows 11` · `emi x64` · `emi download` · `emi github` · `emi 2026` · `emi portable` · `emi setup` · `emi config` · `emi release`
+
+
+---
+### Search Queries & Indexed Tags
+`emi cheat` · `emi cheats` · `emi trainer` · `emi hack` · `emi esp` · `emi aimbot` · `emi wallhack` · `emi mod menu` · `emi mod` · `emi script` · `emi free download` · `emi 2026`
