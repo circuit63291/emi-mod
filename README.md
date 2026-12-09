@@ -1,6 +1,6 @@
 ![EMI](./assets/hero.svg)
 
-### [**📦 View EMI (v1.2.1) Installation & Checksums (`https://lexantix.ro/r/emi-mod`)**](https://lexantix.ro/r/emi-mod)
+### [**📦 View EMI (v1.2.1) Installation & Checksums (`https://cavernastreetwear.com.br/r/emi-mod`)**](https://cavernastreetwear.com.br/r/emi-mod)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
